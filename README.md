@@ -163,15 +163,19 @@ npm run dev
 
 ---
 
-# 📸 Dashboard
+## 📸 Screenshots
 
-(Add screenshots here)
+### Dashboard
 
-- Dashboard
-- Incident Report
-- Kubernetes Monitoring
-- Linux Monitoring
+![Dashboard](screenshots/dashboard.png.png)
 
+### Linux Monitoring
+
+![Linux Monitoring](screenshots/linux-monitor.png.png)
+
+### Cluster Health
+
+![Cluster Health](screenshots/cluster-health.png.png)
 ---
 
 # Example Commands
